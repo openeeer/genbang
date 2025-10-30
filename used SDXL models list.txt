@@ -1,0 +1,3 @@
+Основная используемая модель epiCRealism XL - https://civitai.tech/models/277058/epicrealism-xl
+
+sdxl_vaefix - https://civitai.com/models/101055/sd-xl  (менее реалистичный результат)
